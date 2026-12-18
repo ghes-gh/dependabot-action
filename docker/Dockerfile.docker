@@ -1,1 +1,1 @@
-FROM ghcr.io/dependabot/dependabot-updater-docker:v2.0.20260318122827@sha256:e9d335e16eba28b898a298b00b399a5e927bfeb3cc9bef2499c39c020c706792
+FROM ghcr.io/dependabot/dependabot-updater-docker:v2.0.20261218194428@sha256:bcec59c5edb0ad6ba534a0b8c0d67cd07a5d97031bb1c9cf571ac67718eec45d
